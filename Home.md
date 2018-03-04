@@ -1,3 +1,7 @@
+**DEPRECATION WARNING**: This Wiki has been move. Check the [new repository for latest version](https://github.com/HTTP-APIs/hydra-ecosystem-wiki)
+
+---
+
 Hydrus
 ===================
 Hydrus is a set of **Python** based tools for easier and efficient creation of Hypermedia driven REST-APIs. Hydrus utilises the power of [Linked Data](https://en.wikipedia.org/wiki/Linked_data) to create a powerful REST APIs to serve data.
