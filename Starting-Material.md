@@ -1,1 +1,1 @@
-[Moved to Wiki repository](https://github.com/HTTP-APIs/hydra-ecosystem-wiki/blob/master/Starting-Material.md)
+Moved to Wiki repository. [Follow the link](https://github.com/HTTP-APIs/hydra-ecosystem-wiki/blob/master/Starting-Material.md).
