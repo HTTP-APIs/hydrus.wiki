@@ -1,1 +1,1 @@
-Moved to Wiki repository. [Follow the link](https://github.com/HTTP-APIs/hydra-ecosystem-wiki/blob/master).
+Moved to Wiki repository. [Follow the link](https://github.com/HTTP-APIs/hydra-ecosystem-wiki).
