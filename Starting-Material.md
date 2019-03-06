@@ -1,1 +1,1 @@
-Moved to Wiki repository. [Follow the link](https://www.hydraecosystem.org/Starting-Material).
+Moved to Website repository. [Follow the link](https://www.hydraecosystem.org/Starting-Material).
